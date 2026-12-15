@@ -1,0 +1,14 @@
+{
+  "name": "x2-lite",
+  "displayName": "x2-lite",
+  "version": "1.0.0",
+  "description": "Skills that let one Claude Code session coordinate a team of coding agents through sprints.",
+  "author": {
+    "name": "Teklabs Digital",
+    "url": "https://github.com/teklabsdigital"
+  },
+  "homepage": "https://github.com/teklabsdigital/x2-lite",
+  "repository": "https://github.com/teklabsdigital/x2-lite",
+  "license": "CC-BY-4.0",
+  "keywords": ["workflow", "skills", "agentic", "coordination", "planning"]
+}

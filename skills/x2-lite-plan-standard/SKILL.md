@@ -1,8 +1,14 @@
+---
+name: x2-lite-plan-standard
+description: "The x2-lite plan standard: what a worker's plan must do, in order of importance. Load it before writing or reviewing a plan."
+user-invocable: false
+---
+
 # The plan standard
 
-What a worker's plan must do. The worker writes every plan to it ([WORKER.md](WORKER.md)). The
+What a worker's plan must do. The worker writes every plan to it (the worker skill). The
 coordinator reviews against it, then has the plan read blind against it by the `blind-plan-reviewer`
-agent, which sees only this file and the plan ([COORDINATOR.md](COORDINATOR.md)). This is the one
+agent, which sees only this file and the plan (the coordinator skill). This is the one
 copy. Change it here and both sides change.
 
 Each item says what success looks like. The items are in order of importance.

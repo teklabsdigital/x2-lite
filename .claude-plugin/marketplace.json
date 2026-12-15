@@ -1,0 +1,15 @@
+{
+  "name": "x2-lite",
+  "description": "x2-lite: a coordinator and worker loop for Claude Code.",
+  "owner": {
+    "name": "Teklabs Digital"
+  },
+  "plugins": [
+    {
+      "name": "x2-lite",
+      "source": "./",
+      "description": "The coordinator and worker skills, the plan standard, the record formats and the blind plan reviewer.",
+      "category": "productivity"
+    }
+  ]
+}
